@@ -1,6 +1,6 @@
 # AI Engineering | Two interview projects
-USER NAME: Orbit                                                                                                                                           PASSWORD: Orbit@Cloud#2026Demo
- 
+USER NAME: Orbit
+PASSWORD: Orbit@Cloud#2026Demo
 ## Orbit dashboard
 
 Install Python 3.10 or newer. Extract the entire ZIP. On Windows double-click Start-Windows.bat. On Linux run `python3 dashboard.py`. If the browser does not open, visit https://orbit-tym1.onrender.com while the terminal is running. Stop with Ctrl+C.
