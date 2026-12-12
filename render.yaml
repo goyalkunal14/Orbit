@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: orbit-ai-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --worker-class sync --workers 1 --bind 0.0.0.0:$PORT cloud:application
+    healthCheckPath: /health
+    envVars:
+      - key: DEMO_PASSWORD
+        sync: false
