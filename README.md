@@ -1,6 +1,5 @@
 # AI Engineering | Two interview projects
-USER NAME: Orbit
-PASSWORD: Orbit@Cloud#2026Demo
+USER NAME: Orbit                                                                                                                                           PASSWORD: Orbit@Cloud#2026Demo
  
 ## Orbit dashboard
 
