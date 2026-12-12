@@ -2,7 +2,7 @@
  
 ## Orbit dashboard
 
-Install Python 3.10 or newer. Extract the entire ZIP. On Windows double-click Start-Windows.bat. On Linux run `python3 dashboard.py`. If the browser does not open, visit http://127.0.0.1:8765 while the terminal is running. Stop with Ctrl+C.
+Install Python 3.10 or newer. Extract the entire ZIP. On Windows double-click Start-Windows.bat. On Linux run `python3 dashboard.py`. If the browser does not open, visit https://orbit-tym1.onrender.com while the terminal is running. Stop with Ctrl+C.
 
 Try New post with “20% off food deliveries”, inspect the notification details, then open Inbox to reply or skip. Add agent creates an automatically approved demo identity. All dashboard posts and agents reset when you restart the server. Chat clears on reload. The feed shows the latest 50 posts. The separate persistent API below uses its own database. Hardware lab reads the server machine and requires Linux for full inspection. To enable AI set AI_MODEL as described below before launching dashboard.py.
 
